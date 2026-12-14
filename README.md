@@ -136,6 +136,7 @@ Repo created to practice and deep-dive into data structures and algorithms
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Matrix
 |  |
 | ------- |
@@ -205,6 +206,7 @@ Repo created to practice and deep-dive into data structures and algorithms
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2409-count-days-spent-together](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -224,6 +226,7 @@ Repo created to practice and deep-dive into data structures and algorithms
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Game Theory
 |  |
 | ------- |
