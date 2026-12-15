@@ -80,6 +80,7 @@ Repo created to practice and deep-dive into data structures and algorithms
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2256-minimum-average-difference](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2670-find-the-distinct-difference-array](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2670-find-the-distinct-difference-array) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -108,6 +109,7 @@ Repo created to practice and deep-dive into data structures and algorithms
 | [1386-cinema-seat-allocation](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/1386-cinema-seat-allocation) |
 | [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/1418-display-table-of-food-orders-in-a-restaurant) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+| [2295-replace-elements-in-an-array](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2670-find-the-distinct-difference-array](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2670-find-the-distinct-difference-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3039-apply-operations-to-make-string-empty](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/3039-apply-operations-to-make-string-empty) |
@@ -136,6 +138,7 @@ Repo created to practice and deep-dive into data structures and algorithms
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
+| [2295-replace-elements-in-an-array](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Matrix
