@@ -62,6 +62,7 @@ Repo created to practice and deep-dive into data structures and algorithms
 | [0047-permutations-ii](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/0047-permutations-ii) |
 | [0059-spiral-matrix-ii](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0130-surrounded-regions](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/0130-surrounded-regions) |
+| [0152-maximum-product-subarray](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0200-number-of-islands](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0229-majority-element-ii](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/0229-majority-element-ii) |
@@ -218,6 +219,7 @@ Repo created to practice and deep-dive into data structures and algorithms
 |  |
 | ------- |
 | [0115-distinct-subsequences](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/0115-distinct-subsequences) |
+| [0152-maximum-product-subarray](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0542-01-matrix](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/0542-01-matrix) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [3665-twisted-mirror-path-count](https://github.com/AkshatSalgotra/Leetcode-solutions/tree/master/3665-twisted-mirror-path-count) |
